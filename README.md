@@ -239,7 +239,21 @@ The backend API can be tested using Swagger UI at:
 
 http://127.0.0.1:8000/docs
 
-## 11. Repository
+## 11. Screenshots
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### Add Vehicle
+![Add Vehicle](screenshots/AddVehicle.png)
+
+### Swagger API
+![Swagger API](screenshots/Swagger.png)
+
+### GET Cars Response
+![GET Cars Response](screenshots/GetCarsResponse.png)
+
+## 12. Repository
 
 GitHub Repository:
 
@@ -250,3 +264,4 @@ https://github.com/Pagiloy46/AutoCare
 **AutoCare – Car Maintenance Management System**
 
 Semester Project
+
