@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoCare | Car Management System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">A</span>
+            <span>AutoCare</span>
+        </div>
+
+        <nav class="navigation">
+            <a href="#" class="nav-link active">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>🚗</span> My Vehicles
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>🔧</span> Maintenance
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>📅</span> Service History
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>AutoCare System</p>
+            <span>Version 1.0.0</span>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Manage your vehicles and maintenance</p>
+            </div>
+
+            <div class="user-profile">
+                <div class="user-avatar">YZ</div>
+                <span>Administrator</span>
+            </div>
+        </header>
+
+        <!-- Statistics -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon blue">🚗</div>
+                <div>
+                    <p>Total Vehicles</p>
+                    <h2 id="totalCars">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <div>
+                    <p>Active Vehicles</p>
+                    <h2 id="activeCars">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">🔧</div>
+                <div>
+                    <p>Maintenance Records</p>
+                    <h2 id="maintenanceCount">0</h2>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Vehicles Section -->
+        <section class="vehicles-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>My Vehicles</h2>
+                    <p>Manage your registered vehicles</p>
+                </div>
+
+                <button class="add-button" id="addCarBtn">
+                    + Add Vehicle
+                </button>
+            </div>
+
+            <!-- Search -->
+            <div class="search-container">
+                <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search by make or model..."
+                >
+            </div>
+
+            <!-- Vehicles Table -->
+            <div class="table-container">
+                <table>
+                    <thead>
+                    <tr>
+                        <th>Vehicle</th>
+                        <th>Year</th>
+                        <th>Mileage</th>
+                        <th>Fuel Type</th>
+                        <th>Actions</th>
+                    </tr>
+                    </thead>
+
+                    <tbody id="carsTableBody">
+                    <tr>
+                        <td colspan="5" class="empty-message">
+                            Loading vehicles...
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <p>
+                © 2026 AutoCare. Car Maintenance Management System.
+            </p>
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- JavaScript -->
+<script src="js/app.js"></script>
+
+</body>
+</html>
